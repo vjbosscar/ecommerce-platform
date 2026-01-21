@@ -1,0 +1,11 @@
+### Update Inventory
+POST http://localhost:8081/api/inventory
+Content-Type: application/json
+
+{
+  "productId": 2,
+  "quantity": 30
+}
+
+### Get Inventory
+GET http://localhost:8081/api/inventory/1

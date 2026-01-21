@@ -1,0 +1,19 @@
+### Create Product
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "name": "",
+  "description": "Best performance",
+  "price": 1400.00,
+  "quantity": 100
+}
+
+### Get All Products
+GET http://localhost:8080/api/products
+
+### Get Product by ID
+GET http://localhost:8080/api/products/2
+
+### Check stock from Product Service
+GET http://localhost:8080/api/products/1/stock
